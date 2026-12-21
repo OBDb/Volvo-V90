@@ -1,0 +1,14 @@
+command_id: D018.1F002E80.2261BB|ta=01,fc=1,c=1D
+test_cases:
+- expected_values:
+    V90_ODO_18: 141241
+  response: 1F002E80066261BB0227B9
+- expected_values:
+    V90_ODO_18: 142078
+  response: 1F002E80066261BB022AFE
+- expected_values:
+    V90_ODO_18: 142084
+  response: 1F002E80066261BB022B04
+- expected_values:
+    V90_ODO_18: 142372
+  response: 1F002E80066261BB022C24

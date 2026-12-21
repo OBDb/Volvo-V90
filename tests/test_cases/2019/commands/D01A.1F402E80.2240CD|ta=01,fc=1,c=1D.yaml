@@ -1,0 +1,29 @@
+command_id: D01A.1F402E80.2240CD|ta=01,fc=1,c=1D
+test_cases:
+- expected_values:
+    V90_BAT_V: 12.425
+  response: 1F402E80056240CD0129
+- expected_values:
+    V90_BAT_V: 14.625
+  response: 1F402E80056240CD0181
+- expected_values:
+    V90_BAT_V: 14.7
+  response: 1F402E80056240CD0184
+- expected_values:
+    V90_BAT_V: 14.825
+  response: 1F402E80056240CD0189
+- expected_values:
+    V90_BAT_V: 14.85
+  response: 1F402E80056240CD018A
+- expected_values:
+    V90_BAT_V: 14.875
+  response: 1F402E80056240CD018B
+- expected_values:
+    V90_BAT_V: 14.9
+  response: 1F402E80056240CD018C
+- expected_values:
+    V90_BAT_V: 14.925
+  response: 1F402E80056240CD018D
+- expected_values:
+    V90_BAT_V: 14.95
+  response: 1F402E80056240CD018E
