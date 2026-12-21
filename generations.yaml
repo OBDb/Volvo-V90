@@ -1,0 +1,16 @@
+references:
+  - "https://en.wikipedia.org/wiki/Volvo_V90"
+
+generations:
+  - name: "First Generation (P80)"
+    start_year: 1997
+    end_year: 1998
+    description: "The original V90 was the 960 estate renamed for its last two model years, with the rear-wheel-drive 2.9-litre straight-six."
+  - name: "Second Generation (SPA)"
+    start_year: 2017
+    end_year: 2020
+    description: "The estate version of the S90 on the Scalable Product Architecture, sharing its modules with the S90 and XC90. Four-cylinder Drive-E petrol and diesel engines, and the T8 plug-in hybrid."
+  - name: "Second Generation (2021 Facelift)"
+    start_year: 2021
+    end_year: 2026
+    description: "The facelift added mild-hybrid B-series engines and a larger battery for the T8 plug-in hybrid."
