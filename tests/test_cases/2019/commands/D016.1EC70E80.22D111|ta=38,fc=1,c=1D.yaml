@@ -1,0 +1,14 @@
+command_id: D016.1EC70E80.22D111|ta=38,fc=1,c=1D
+test_cases:
+- expected_values:
+    V90_MODULE_V: 14.6
+  response: 1EC70E800462D11192
+- expected_values:
+    V90_MODULE_V: 14.7
+  response: 1EC70E800462D11193
+- expected_values:
+    V90_MODULE_V: 14.8
+  response: 1EC70E800462D11194
+- expected_values:
+    V90_MODULE_V: 14.9
+  response: 1EC70E800462D11195

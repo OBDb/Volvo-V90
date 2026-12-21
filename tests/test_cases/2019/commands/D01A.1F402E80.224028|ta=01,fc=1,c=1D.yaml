@@ -1,0 +1,8 @@
+command_id: D01A.1F402E80.224028|ta=01,fc=1,c=1D
+test_cases:
+- expected_values:
+    V90_BAT_ST_CHG: 62.8
+  response: 1F402E80056240280274
+- expected_values:
+    V90_BAT_ST_CHG: 70.5
+  response: 1F402E800562402802C1

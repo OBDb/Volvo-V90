@@ -1,0 +1,17 @@
+command_id: D01A.1F422E80.224337|ta=11,fc=1,c=1D
+test_cases:
+- expected_values:
+    V90_HEAT_EXCHANGER_T_V_2: 64
+  response: 1F422E800662433714A41C
+- expected_values:
+    V90_HEAT_EXCHANGER_T_V_2: 64
+  response: 1F422E800662433714F418
+- expected_values:
+    V90_HEAT_EXCHANGER_T_V_2: 80
+  response: 1F422E8006624337190410
+- expected_values:
+    V90_HEAT_EXCHANGER_T_V_2: 86.4
+  response: 1F422E80066243371BD40C
+- expected_values:
+    V90_HEAT_EXCHANGER_T_V_2: 89.6
+  response: 1F422E80066243371C240C
