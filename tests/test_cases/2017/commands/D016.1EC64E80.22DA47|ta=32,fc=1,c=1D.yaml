@@ -1,0 +1,11 @@
+command_id: D016.1EC64E80.22DA47|ta=32,fc=1,c=1D
+test_cases:
+- expected_values:
+    V90_GEAR_RAT_REQ: 1.221
+  response: 1EC64E800562DA4704C5
+- expected_values:
+    V90_GEAR_RAT_REQ: 4.015
+  response: 1EC64E800562DA470FAF
+- expected_values:
+    V90_GEAR_RAT_REQ: 5.25
+  response: 1EC64E800562DA471482

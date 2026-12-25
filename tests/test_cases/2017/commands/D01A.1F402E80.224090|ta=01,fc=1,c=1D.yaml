@@ -1,0 +1,17 @@
+command_id: D01A.1F402E80.224090|ta=01,fc=1,c=1D
+test_cases:
+- expected_values:
+    V90_BAT_CURRENT: -14.4375
+  response: 1F402E80056240901F19
+- expected_values:
+    V90_BAT_CURRENT: -14.3125
+  response: 1F402E80056240901F1B
+- expected_values:
+    V90_BAT_CURRENT: 14.1875
+  response: 1F402E800562409020E3
+- expected_values:
+    V90_BAT_CURRENT: 29.5625
+  response: 1F402E800562409021D9
+- expected_values:
+    V90_BAT_CURRENT: 45.5625
+  response: 1F402E800562409022D9

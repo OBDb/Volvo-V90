@@ -1,0 +1,7 @@
+command_id: D018.1F002E80.22D906|ta=01,fc=1,c=1D
+test_cases:
+- expected_values:
+    V90_ODO_LAST_SERVICE: 41605
+  response: |-
+    1F002E80100C62D90600A285
+    1F002E80210F4EA6EC058C00

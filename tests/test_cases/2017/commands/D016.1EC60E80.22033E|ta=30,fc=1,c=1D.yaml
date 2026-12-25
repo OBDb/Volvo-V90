@@ -1,0 +1,17 @@
+command_id: D016.1EC60E80.22033E|ta=30,fc=1,c=1D
+test_cases:
+- expected_values:
+    V90_BOOST_AIR_P_AFTER: 132.94
+  response: 1EC60E800562033E33EE
+- expected_values:
+    V90_BOOST_AIR_P_AFTER: 133.25
+  response: 1EC60E800562033E340D
+- expected_values:
+    V90_BOOST_AIR_P_AFTER: 133.36
+  response: 1EC60E800562033E3418
+- expected_values:
+    V90_BOOST_AIR_P_AFTER: 133.47
+  response: 1EC60E800562033E3423
+- expected_values:
+    V90_BOOST_AIR_P_AFTER: 133.78
+  response: 1EC60E800562033E3442

@@ -1,0 +1,8 @@
+command_id: D016.1EC64E80.22DA38|ta=32,fc=1,c=1D
+test_cases:
+- expected_values:
+    V90_DRIVEN_SHFT_SPD: 0
+  response: 1EC64E800562DA380000
+- expected_values:
+    V90_DRIVEN_SHFT_SPD: 131
+  response: 1EC64E800562DA380083
