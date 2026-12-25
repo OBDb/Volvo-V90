@@ -10,11 +10,23 @@ test_cases:
     V90_BAT_CURRENT: -4.125
   response: 1F402E80056240901FBE
 - expected_values:
+    V90_BAT_CURRENT: -2.4375
+  response: 1F402E80056240901FD9
+- expected_values:
+    V90_BAT_CURRENT: 10.375
+  response: 1F402E800562409020A6
+- expected_values:
+    V90_BAT_CURRENT: 13.375
+  response: 1F402E800562409020D6
+- expected_values:
     V90_BAT_CURRENT: 14.1875
   response: 1F402E800562409020E3
 - expected_values:
     V90_BAT_CURRENT: 29.5625
   response: 1F402E800562409021D9
+- expected_values:
+    V90_BAT_CURRENT: 31.6875
+  response: 1F402E800562409021FB
 - expected_values:
     V90_BAT_CURRENT: 45.5625
   response: 1F402E800562409022D9

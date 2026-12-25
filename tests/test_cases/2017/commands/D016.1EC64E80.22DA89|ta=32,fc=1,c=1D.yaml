@@ -1,6 +1,12 @@
 command_id: D016.1EC64E80.22DA89|ta=32,fc=1,c=1D
 test_cases:
 - expected_values:
+    V90_ENG_TQ: -29
+  response: 1EC64E800562DA8912DE
+- expected_values:
+    V90_ENG_TQ: -20
+  response: 1EC64E800562DA891338
+- expected_values:
     V90_ENG_TQ: -2
   response: 1EC64E800562DA8913EC
 - expected_values:

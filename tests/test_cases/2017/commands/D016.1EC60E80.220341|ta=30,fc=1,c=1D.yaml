@@ -1,6 +1,9 @@
 command_id: D016.1EC60E80.220341|ta=30,fc=1,c=1D
 test_cases:
 - expected_values:
+    V90_BOOST_AIR_T: 16.875
+  response: 1EC60E80046203415B
+- expected_values:
     V90_BOOST_AIR_T: 20.625
   response: 1EC60E800462034161
 - expected_values:
@@ -12,6 +15,9 @@ test_cases:
 - expected_values:
     V90_BOOST_AIR_T: 35.625
   response: 1EC60E800462034179
+- expected_values:
+    V90_BOOST_AIR_T: 37.5
+  response: 1EC60E80046203417C
 - expected_values:
     V90_BOOST_AIR_T: 39.375
   response: 1EC60E80046203417F

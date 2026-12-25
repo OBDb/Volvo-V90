@@ -7,5 +7,11 @@ test_cases:
     V90_ATF_T: 67
   response: 1EC64E800562DA3B0043
 - expected_values:
+    V90_ATF_T: 68
+  response: 1EC64E800562DA3B0044
+- expected_values:
+    V90_ATF_T: 71
+  response: 1EC64E800562DA3B0047
+- expected_values:
     V90_ATF_T: 75
   response: 1EC64E800562DA3B004B

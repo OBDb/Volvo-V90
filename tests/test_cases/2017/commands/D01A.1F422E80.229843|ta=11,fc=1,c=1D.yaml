@@ -1,6 +1,9 @@
 command_id: D01A.1F422E80.229843|ta=11,fc=1,c=1D
 test_cases:
 - expected_values:
+    V90_INTERIOR_T: 21.6
+  response: 1F422E800562984366FC
+- expected_values:
     V90_INTERIOR_T: 22.4
   response: 1F422E8005629843675C
 - expected_values:
