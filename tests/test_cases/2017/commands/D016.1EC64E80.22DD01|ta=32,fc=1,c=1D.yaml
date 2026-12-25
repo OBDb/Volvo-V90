@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     V90_ODO: 47224
   response: 1EC64E800662DD0100B878
+- expected_values:
+    V90_ODO: 47228
+  response: 1EC64E800662DD0100B87C
+- expected_values:
+    V90_ODO: 47231
+  response: 1EC64E800662DD0100B87F

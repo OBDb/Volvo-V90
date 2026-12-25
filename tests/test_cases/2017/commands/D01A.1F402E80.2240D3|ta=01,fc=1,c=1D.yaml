@@ -15,3 +15,9 @@ test_cases:
 - expected_values:
     V90_AUXILIARY_BAT_T: 34
   response: 1F402E80046240D354
+- expected_values:
+    V90_AUXILIARY_BAT_T: 35
+  response: 1F402E80046240D355
+- expected_values:
+    V90_AUXILIARY_BAT_T: 36
+  response: 1F402E80046240D356

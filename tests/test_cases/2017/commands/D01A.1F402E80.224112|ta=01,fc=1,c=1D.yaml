@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     V90_AUXILIARY_BAT: 0
   response: 1F402E80056241127F00
+- expected_values:
+    V90_AUXILIARY_BAT: 1
+  response: 1F402E80056241128000

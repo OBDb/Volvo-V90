@@ -7,5 +7,11 @@ test_cases:
     V90_EVAPORATOR_T_V_2: 6.4
   response: 1F422E800662982002DC58
 - expected_values:
+    V90_EVAPORATOR_T_V_2: 6.4
+  response: 1F422E800662982002E458
+- expected_values:
+    V90_EVAPORATOR_T_V_2: 6.4
+  response: 1F422E800662982002F458
+- expected_values:
     V90_EVAPORATOR_T_V_2: 9.6
   response: 1F422E800662982003A454

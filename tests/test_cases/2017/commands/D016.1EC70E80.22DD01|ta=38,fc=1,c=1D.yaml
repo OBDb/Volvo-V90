@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     V90_DEM_ODO: 47224
   response: 1EC70E800662DD0100B878
+- expected_values:
+    V90_DEM_ODO: 47229
+  response: 1EC70E800662DD0100B87D
+- expected_values:
+    V90_DEM_ODO: 47232
+  response: 1EC70E800662DD0100B880

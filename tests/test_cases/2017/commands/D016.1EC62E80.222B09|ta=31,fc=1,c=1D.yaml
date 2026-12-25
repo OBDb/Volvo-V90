@@ -4,5 +4,11 @@ test_cases:
     V90_RR_WHL_SPD: 0
   response: 1EC62E8004622B0900
 - expected_values:
+    V90_RR_WHL_SPD: 21
+  response: 1EC62E8004622B0915
+- expected_values:
+    V90_RR_WHL_SPD: 47
+  response: 1EC62E8004622B092F
+- expected_values:
     V90_RR_WHL_SPD: 50
   response: 1EC62E8004622B0932

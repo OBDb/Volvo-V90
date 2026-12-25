@@ -8,4 +8,7 @@ test_cases:
   response: 1F422E80066243370A0448
 - expected_values:
     V90_HEAT_EXCHANGER_T_V_2: 35.2
+  response: 1F422E80066243370B943C
+- expected_values:
+    V90_HEAT_EXCHANGER_T_V_2: 35.2
   response: 1F422E80066243370BE43C

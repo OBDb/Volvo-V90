@@ -13,5 +13,11 @@ test_cases:
     V90_BOOST_AIR_P_AFTER: 133.47
   response: 1EC60E800562033E3423
 - expected_values:
+    V90_BOOST_AIR_P_AFTER: 133.68
+  response: 1EC60E800562033E3438
+- expected_values:
     V90_BOOST_AIR_P_AFTER: 133.78
   response: 1EC60E800562033E3442
+- expected_values:
+    V90_BOOST_AIR_P_AFTER: 144.64
+  response: 1EC60E800562033E3880
