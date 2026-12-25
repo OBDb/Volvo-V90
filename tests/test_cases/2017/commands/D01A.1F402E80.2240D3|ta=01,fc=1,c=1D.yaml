@@ -1,0 +1,14 @@
+command_id: D01A.1F402E80.2240D3|ta=01,fc=1,c=1D
+test_cases:
+- expected_values:
+    V90_AUXILIARY_BAT_T: 27
+  response: 1F402E80046240D34D
+- expected_values:
+    V90_AUXILIARY_BAT_T: 28
+  response: 1F402E80046240D34E
+- expected_values:
+    V90_AUXILIARY_BAT_T: 30
+  response: 1F402E80046240D350
+- expected_values:
+    V90_AUXILIARY_BAT_T: 32
+  response: 1F402E80046240D352
