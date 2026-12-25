@@ -7,6 +7,9 @@ test_cases:
     V90_BAT_CURRENT: -14.3125
   response: 1F402E80056240901F1B
 - expected_values:
+    V90_BAT_CURRENT: -4.125
+  response: 1F402E80056240901FBE
+- expected_values:
     V90_BAT_CURRENT: 14.1875
   response: 1F402E800562409020E3
 - expected_values:
