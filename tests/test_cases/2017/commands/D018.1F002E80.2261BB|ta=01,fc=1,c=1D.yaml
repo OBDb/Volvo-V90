@@ -7,5 +7,5 @@ test_cases:
     V90_ODO_18: 47359
   response: 1F002E80066261BB00B8FF
 - expected_values:
-    V90_ODO_18: 47360
-  response: 1F002E80066261BB00B900
+    V90_ODO_18: 47616
+  response: 1F002E80066261BB00BA00
